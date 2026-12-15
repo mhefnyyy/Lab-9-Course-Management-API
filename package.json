@@ -1,0 +1,23 @@
+{
+  "name": "lab-9-web",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 9 - Course Management API (Udemy-style) with Express, MongoDB, Mongoose and Routers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "rest-api"
+  ],
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.3"
+  }
+}
